@@ -67,8 +67,8 @@
 | 🎓 **Exam Management System** | Complete end-to-end examination workflow managing marks, result publishing, and reappear requests | `Laravel` `MySQL` `REST API` |
 | 🏫 **Academic Management System** | Unified portal managing multi-institute operations, course mapping, and student records | `PHP` `MySQL` `JavaScript` |
 | 💬 **Real-Time Chat App** | Instant messaging platform featuring live chat updates and user status tracking | `Node.js` `Express` `JavaScript` |
-| 💄 **HoneyBee Beauty** | E-commerce storefront and brand showcase designed for seamless desktop/mobile browsing | `Laravel` `Bootstrap` `MySQL` |
-| 📊 **Smart Attendance Tracker** | Automated daily record logger with dynamic analytics and monthly reporting exports | `PHP` `MySQL` `JS` |
+| 💄 **[HoneyBee Beauty](https://github.com/renugangwar1/honeyBEE)** | E-commerce storefront and brand showcase designed for seamless desktop/mobile browsing | `Laravel` `Bootstrap` `MySQL` |
+| 📊 **[Smart Attendance Tracker](https://github.com/renugangwar1/attendance_tracker)** | Automated daily record logger with dynamic analytics and monthly reporting exports | `PHP` `MySQL` `JS` |
 
 ---
 
