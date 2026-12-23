@@ -1,7 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="Renu Gangwar, full-stack developer. Laravel, PHP and MySQL.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/christmas-header-dark.svg">
+  <img src="./assets/christmas-header-light.svg" width="100%" alt="Merry Christmas from Renu Gangwar, full-stack developer. Laravel, PHP and MySQL.">
 </picture>
+
+🎄 **Merry Christmas and a happy New Year!** Wishing you warm days, good company and bug-free holidays. 🎁
 
 I build software for colleges and exam offices: the systems that take a student from enrolment to final result. Based in Noida, India.
 
@@ -32,3 +34,8 @@ The code for this one is private. The projects below are open.
 <img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,nodejs,express,react,mongodb,html,css,bootstrap,git,github,postman,vscode&perline=15" alt="PHP, Laravel, MySQL, JavaScript, Node.js, Express, React, MongoDB, HTML, CSS, Bootstrap, Git, GitHub, Postman and VS Code">
 
 Currently learning system design and performance optimization.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/christmas-footer-dark.svg">
+  <img src="./assets/christmas-footer-light.svg" width="100%" alt="A snowy village at Christmas with a snowman, lit windows and falling snow.">
+</picture>
